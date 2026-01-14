@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Objetivo</title>
+<link rel="stylesheet" type="text/css" href="estilodoc.css">
+</head>
+<body bgcolor="#ECEFF1">
+</script>
+<div style="background-color:; width: 1450px; height: 400px; border-radius: 14px 14px 14px;">
+<div style="background-color:; width: 1430px; height: 50px; border-radius: 14px; padding: 14px; text-align: center;">
+<div style="text-align:center;">
+<div id="div1">
+<ul class="lista1">
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;" ><a href="Index.html" style="color:#607D8B;">Home</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;;" ><a href="Problematica.html" style="color:#607D8B;">Problemática</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;;" ><a href="Objetivo.html" style="color:#607D8B;" >Objetivo</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;;" ><a href="Recursos.html" style="color:#607D8B;">Recursos</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;" ><a href="Revista.html" style="color:#607D8B;" >Revista</a></li>
+</ul>
+</div>
+</div>
+<div class="banner">
+    <img src="USO TECNO.gif" alt="Banner">
+</div>
+<h1 class="titulo-principal" id="maquina"></h1>
+
+<div class="objetivos-box">
+
+<div class="objetivo-item">
+    <div class="objetivo-texto">
+        Analizar y reflexionar sobre el uso excesivo de la tecnología en los estudiantes de primero de bachillerato, considerando que los dispositivos digitales forman parte del entorno escolar y familiar, y que su uso inadecuado puede afectar el rendimiento académico y las relaciones interpersonales.
+    </div>
+    <div class="objetivo-img">
+        <img src="techg.jpg">
+    </div>
+</div>
+
+<div class="objetivo-item">
+    <div class="objetivo-texto">
+        Concienciar a los estudiantes sobre los riesgos que implica el uso prolongado de celulares, redes sociales y videojuegos, fomentando una actitud responsable tanto en el hogar como en la institución educativa.
+    </div>
+    <div class="objetivo-img">
+        <img src="RIESGOOOO.jpg">
+    </div>
+</div>
+
+<div class="objetivo-item">
+    <div class="objetivo-texto">
+        Informar a la comunidad educativa acerca de las consecuencias físicas, emocionales y académicas que puede ocasionar la dependencia tecnológica, promoviendo un mejor aprovechamiento del tiempo de estudio y descanso.
+    </div>
+    <div class="objetivo-img">
+        <img src="FERS.jpg">
+    </div>
+</div>
+
+<div class="objetivo-item">
+    <div class="objetivo-texto">
+        Fomentar el uso equilibrado y educativo de la tecnología, incentivando el empleo de herramientas digitales que apoyen el aprendizaje académico y eviten el uso excesivo que pueda afectar el desarrollo integral de los estudiantes.
+    </div>
+    <div class="objetivo-img">
+        <img src="CRECER.jpg">
+    </div>
+</div>
+
+</div>
+<script>
+const texto = "OBJETIVOS";
+let i = 0;
+const velocidad = 140;
+
+function escribir(){
+    if(i < texto.length){
+        document.getElementById("maquina").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(escribir, velocidad);
+    }
+}
+escribir();
+</script>
+
+</body>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" type="text/css" href="estilodoc.css">
+</head>
+
+<body bgcolor="#ECEFF1">
+<script>
+var nombre = prompt("¿Cuál es tu nombre?");
+
+if(nombre != null && nombre != ""){
+    document.write(`
+    <div id="pantallaSaludo" style="
+        position:fixed;
+        top:0;
+        left:0;
+        width:100%;
+        height:100%;
+        background:#ECEFF1;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        font-size:40px;
+        font-family:Arial;
+        color:#37474F;
+        z-index:9999;
+        text-align:center;
+    ">
+        Hola ${nombre}, bienvenido a esta página 👋
+    </div>
+    `);
+
+    setTimeout(function(){
+        document.getElementById("pantallaSaludo").style.display = "none";
+    }, 5000);
+}
+</script>
+
+<div style="width:1450px; border-radius:14px; margin:auto;">
+
+<div style="height:50px; padding:14px; text-align:center;">
+<div id="div1">
+<ul class="lista1">
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;"><a href="Index.html" style="color:#607D8B;">Home</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;"><a href="Problematica.html" style="color:#607D8B;">Problemática</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;"><a href="Objetivo.html" style="color:#607D8B;">Objetivo</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;"><a href="Recursos.html" style="color:#607D8B;">Recursos</a></li>
+<li style="font-weight:bold;font-size:38px;margin:20px;display:inline;"><a href="Revista.html" style="color:#607D8B;">Revista</a></li>
+</ul>
+</div>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+    <img src="USO TECNO.gif" alt="Banner">
+</div>
+
+<h1 class="titulo-principal">Uso Excesivo de la Tecnología</h1>
+
+<div class="contenedor-info">
+
+    <div class="imagen-lado">
+        <img src="unnamed.jpg">
+    </div>
+
+    <div class="texto-lado">
+        <h2>Uso excesivo de la tecnología en estudiantes de 1ro de bachillerato</h2>
+        <p>
+        En la actualidad, la tecnología forma parte fundamental de la vida de los estudiantes, ya que se encuentra presente en la mayoría de actividades académicas y personales. El uso de celulares, computadoras, tablets y redes sociales ha facilitado el acceso a la información y ha mejorado muchas formas de aprendizaje; sin embargo, su uso excesivo también ha generado problemas que afectan el rendimiento académico, la concentración y la responsabilidad escolar.<br><br></p>
+
+        Por esta razón, surge la presente revista digital como un espacio de información, reflexión y concienciación dirigido a los estudiantes de primero de bachillerato de la Unidad Educativa Fiscal “Dolores Sucre”. A través de sus contenidos se busca analizar el impacto del uso excesivo de la tecnología y promover un uso responsable, equilibrado y positivo de los recursos digitales.
+        </p>
+    </div>
+
+</div> <!-- AQUÍ termina tu bloque de texto + imagen -->
+
+<!-- AQUÍ VA EL VIDEO -->
+<div class="video-seccion">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/weqG2eAWA6E?si=Qal59-owdFp867bO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   
+
+
+
+</div>
+
+
+
+</body>
+</html>
+
+
+
+
+
+ 
+
+
